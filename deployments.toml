@@ -25,6 +25,20 @@ price_reporters = [
 ]
 authorized_callers = []
 
+[prod-1]
+account = "multi-feed-prod-1.atlas-oracle.near"
+owner = "atlas-oracle.near"
+description = "MultiFeed"
+open_read_enabled = true
+admins = ["atlas-oracle.near"]
+products = ["atlas-oracle.near"]
+price_reporters = [
+    "a3e66a0d9a6ee92b457d805a8a9b0ea5d53a7c6836aabca05c092748305e4646",
+    "9a046176bf87ccb4dc37a61521db5c3b39fdd847284180dda207a53b4f5f8f67",
+    "673f41fe9e7ca0d8edcfd715091976d61ce267ab3038328b63556f5fd3496d10",
+]
+authorized_callers = []
+
 [qa-1-testnet]
 account = "multi-feed-qa-1.atlas-oracle.testnet"
 owner = "michael_wang.testnet"
